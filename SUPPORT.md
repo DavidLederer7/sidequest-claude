@@ -26,18 +26,10 @@ Uninstall duplicate development copies before judging repeated openings.
 
 ## Claude terminal
 
-1. Use Claude Code 2.1.287+ with Sidequest installed and native mods allowed.
-   Restart after installing, then enter `/sidequest-terminal`.
-2. Click a block's label, then a direction. **Keyboard help** explains shortcuts.
-3. Use **Minimize** or press **Esc** while the game is focused to hide it.
-   It stays hidden until **Play** or `/sidequest-terminal` is used again.
-4. Automatic breaks start Off. Change them inside the terminal game's Settings;
-   those settings are separate from desktop/Cowork hooks.
-
-If the command is unknown, check that Sidequest is enabled in this session and
-native mods are permitted. Do not install a duplicate prototype or bypass your
-organization's settings. Resize the pane if the game asks for more room.
-Terminal progress lasts for the session; closing Claude ends that progress.
+The directory package excludes native mods. Run
+`node "<plugin-root>/scripts/play-terminal.mjs"` in a separate terminal.
+Type `h` for help and `q` to quit. Automatic terminal openings are not supported.
+Do not change host trust settings to enable a native pane.
 
 Chat/Cowork inline play uses the **sidequest-chat** connector. If disconnected,
 connect it through the plugin's Connectors tab and start a new conversation.
@@ -45,6 +37,6 @@ No Sidequest account or API key is needed. The connector cannot change local
 automatic-break settings; ask the full plugin in Cowork to change those.
 
 Mac desktop, Cowork and terminal have been playtested; a Windows tester
-reported success with an earlier desktop package. The new terminal pane on
+reported success with an earlier desktop package. The standalone terminal game on
 Windows, Linux, mobile, and a complete host/version matrix are unverified.
 There is no guaranteed reply time. Host display capabilities vary by version.

@@ -1,4 +1,8 @@
 import {
+  external_exports,
+  v3_default
+} from "./shared-TOSAB6AX.mjs";
+import {
   BRAND,
   DIRTY,
   EMPTY_PATH,
@@ -60,7 +64,6 @@ import {
   effectsType,
   en_default,
   enumType,
-  external_exports,
   functionType,
   getErrorMap,
   getParsedType,
@@ -102,9 +105,8 @@ import {
   unionType,
   unknownType,
   util,
-  v3_default,
   voidType
-} from "./shared-FKZRMZ4G.mjs";
+} from "./shared-DVBXTLPB.mjs";
 import "./shared-HHCBSOCX.mjs";
 export {
   BRAND,

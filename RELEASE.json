@@ -1,17 +1,13 @@
 {
-  "version": "0.5.25",
+  "version": "0.5.26",
   "sourceCommit": "eea6bd8585bbf95547545959bf6c916b806eb6cd",
   "sourceHasUncommittedChanges": true,
   "profile": "claude",
   "audit": {
-    "version": "0.5.25",
-    "files": 53,
-    "bytes": 2656027,
-    "warnings": [
-      "mcp/assets/sidequest-widget.html: exceeds 256 KiB automatic scan window; human review required",
-      "mcp/shared-XD7DXOTJ.mjs: exceeds 256 KiB automatic scan window; human review required",
-      "mcp/sidequest-mcp-app.mjs: exceeds 256 KiB automatic scan window; human review required"
-    ]
+    "version": "0.5.26",
+    "files": 252,
+    "bytes": 2792686,
+    "warnings": []
   },
   "verification": {
     "doctor": "passed",

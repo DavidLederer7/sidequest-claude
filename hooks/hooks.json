@@ -45,8 +45,5 @@
         ]
       }
     ]
-  },
-  "modules": [
-    "./terminal/register.mjs"
-  ]
+  }
 }

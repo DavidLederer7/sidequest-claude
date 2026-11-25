@@ -20,12 +20,7 @@ the card without changing saved preferences. Setup remains in Settings.
 
 Only when the user asks for setup, read preferences, check the installed plugin,
 and guide them through the host's permission review. Never approve hooks, change
-trust files, or bypass a review. For Codex, explain `/hooks` in Codex CLI. On Mac,
-offer the user the bundled `scripts/review-codex-hooks.command` (relative to the
-plugin root) to open themselves. It only locates and launches the CLI; the user
-must review permissions. Do not launch an interactive CLI in the agent's terminal.
-If the CLI is missing, explain the prerequisite rather than silently installing it.
-For Claude Code, confirm the plugin is enabled and follow host permission prompts.
+trust files, or bypass a review. For Claude Code, confirm the plugin is enabled and follow host permission prompts.
 Ask which delay they want before saving a change. Shared preferences affect both
 apps on this device; saving them does not grant hook permissions.
 
@@ -251,21 +246,7 @@ the user can open it in their app's browser if available.
 
 ## Terminal-only hosts
 
-In Claude Code 2.1.287+ with the native module enabled, tell the user to enter
-`/sidequest-terminal` to open the native pane. It ships inside this Claude
-plugin; no separate prototype install or special launcher is needed. The user
-clicks a block label and a direction; Keyboard help explains optional shortcuts.
-Minimize or focused Esc hides the pane and keeps it hidden until Play or the
-command is used again. Terminal automatic breaks start Off and are configured
-inside its Settings (15/30/60 seconds, pause, Off). They use a native timer,
-not classic hook tickets, and do not take keyboard focus. Terminal settings
-are separate from desktop/Cowork preferences, and progress is session-only.
-Do not use the graphical preferences tools to claim a terminal setting changed.
-The native module marks its own process so classic Sidequest start/check hooks
-stay silent; never set that flag yourself or change trust/host settings.
-
-If native mods are unavailable, for a manual request offer the public game link
-or the bundled standalone terminal game:
+For a manual request, offer the public game link or the bundled standalone terminal game:
 `node "<plugin-root>/scripts/play-terminal.mjs"` in a separate terminal or split
 pane. Resolve `<plugin-root>` to the actual installed plugin directory (two levels
 above this skill). This entrypoint ships in the Claude package; it requires no

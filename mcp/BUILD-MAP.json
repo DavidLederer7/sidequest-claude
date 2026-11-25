@@ -2,50 +2,634 @@
   "description": "Readable local ESM modules and HTML assets. No runtime downloads. Paths are relative to prototypes/mcp-app in the source repository; plugin/ denotes plugins/sidequest.",
   "files": [
     {
+      "path": "dependency--modelcontextprotocol-sdk-dist-esm-server-mcp-js.mjs",
+      "bytes": 2997,
+      "sources": [
+        "node_modules/@modelcontextprotocol/sdk/dist/esm/server/mcp.js"
+      ]
+    },
+    {
+      "path": "dependency--modelcontextprotocol-sdk-dist-esm-shared-protocol-js.mjs",
+      "bytes": 2837,
+      "sources": [
+        "node_modules/@modelcontextprotocol/sdk/dist/esm/shared/protocol.js"
+      ]
+    },
+    {
+      "path": "dependency--modelcontextprotocol-ext-apps-dist-src-server-index-js.mjs",
+      "bytes": 2931,
+      "sources": [
+        "node_modules/@modelcontextprotocol/ext-apps/dist/src/server/index.js"
+      ]
+    },
+    {
+      "path": "dependency-ajv-dist-compile-codegen-index-js.mjs",
+      "bytes": 125,
+      "sources": [
+        "node_modules/ajv/dist/compile/codegen/index.js"
+      ]
+    },
+    {
+      "path": "dependency-ajv-dist-compile-validate-index-js.mjs",
+      "bytes": 159,
+      "sources": [
+        "node_modules/ajv/dist/compile/validate/index.js"
+      ]
+    },
+    {
+      "path": "dependency-fast-uri-lib-utils-js.mjs",
+      "bytes": 121,
+      "sources": [
+        "node_modules/fast-uri/lib/utils.js"
+      ]
+    },
+    {
+      "path": "dependency-fast-uri-index-js.mjs",
+      "bytes": 159,
+      "sources": [
+        "node_modules/fast-uri/index.js"
+      ]
+    },
+    {
+      "path": "dependency-ajv-dist-core-js.mjs",
+      "bytes": 247,
+      "sources": [
+        "node_modules/ajv/dist/core.js"
+      ]
+    },
+    {
+      "path": "dependency--modelcontextprotocol-sdk-dist-esm-server-index-js.mjs",
+      "bytes": 2919,
+      "sources": [
+        "node_modules/@modelcontextprotocol/sdk/dist/esm/server/index.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-core-compile-js.mjs",
+      "bytes": 385,
+      "sources": [
+        "node_modules/zod/v4/core/compile.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-core-api-js.mjs",
+      "bytes": 3035,
+      "sources": [
+        "node_modules/zod/v4/core/api.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-core-to-json-schema-js.mjs",
+      "bytes": 515,
+      "sources": [
+        "node_modules/zod/v4/core/to-json-schema.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-core-json-schema-processors-js.mjs",
+      "bytes": 1897,
+      "sources": [
+        "node_modules/zod/v4/core/json-schema-processors.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-mini-schemas-js.mjs",
+      "bytes": 7246,
+      "sources": [
+        "node_modules/zod/v4/mini/schemas.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-classic-schemas-js.mjs",
+      "bytes": 6720,
+      "sources": [
+        "node_modules/zod/v4/classic/schemas.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-classic-from-json-schema-js.mjs",
+      "bytes": 2487,
+      "sources": [
+        "node_modules/zod/v4/classic/from-json-schema.js"
+      ]
+    },
+    {
+      "path": "dependency--modelcontextprotocol-sdk-dist-esm-types-js.mjs",
+      "bytes": 11901,
+      "sources": [
+        "node_modules/@modelcontextprotocol/sdk/dist/esm/types.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-ua-js.mjs",
+      "bytes": 186,
+      "sources": [
+        "node_modules/zod/v4/locales/ua.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-ur-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/ur.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-uz-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/uz.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-vi-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/vi.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-zh-CN-js.mjs",
+      "bytes": 160,
+      "sources": [
+        "node_modules/zod/v4/locales/zh-CN.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-zh-TW-js.mjs",
+      "bytes": 160,
+      "sources": [
+        "node_modules/zod/v4/locales/zh-TW.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-yo-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/yo.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-index-js.mjs",
+      "bytes": 4807,
+      "sources": [
+        "node_modules/zod/v4/locales/index.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-sl-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/sl.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-sv-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/sv.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-ta-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/ta.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-tg-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/tg.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-th-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/th.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-tk-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/tk.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-tr-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/tr.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-uk-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/uk.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-ota-js.mjs",
+      "bytes": 156,
+      "sources": [
+        "node_modules/zod/v4/locales/ota.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-ps-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/ps.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-pl-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/pl.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-pt-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/pt.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-pt-BR-js.mjs",
+      "bytes": 160,
+      "sources": [
+        "node_modules/zod/v4/locales/pt-BR.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-ro-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/ro.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-ru-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/ru.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-sk-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/sk.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-ko-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/ko.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-lt-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/lt.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-mk-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/mk.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-ms-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/ms.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-ne-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/ne.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-nl-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/nl.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-nn-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/nn.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-no-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/no.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-id-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/id.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-is-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/is.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-it-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/it.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-ja-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/ja.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-ka-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/ka.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-km-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/km.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-kh-js.mjs",
+      "bytes": 186,
+      "sources": [
+        "node_modules/zod/v4/locales/kh.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-kn-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/kn.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-fr-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/fr.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-fr-CA-js.mjs",
+      "bytes": 160,
+      "sources": [
+        "node_modules/zod/v4/locales/fr-CA.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-gu-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/gu.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-he-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/he.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-hi-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/hi.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-hr-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/hr.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-hu-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/hu.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-hy-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/hy.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-da-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/da.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-de-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/de.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-el-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/el.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-en-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/en.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-eo-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/eo.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-es-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/es.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-fa-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/fa.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-fi-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/fi.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-ar-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/ar.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-az-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/az.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-be-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/be.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-bg-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/bg.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-bn-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/bn.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-ca-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/ca.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-ckb-js.mjs",
+      "bytes": 156,
+      "sources": [
+        "node_modules/zod/v4/locales/ckb.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-locales-cs-js.mjs",
+      "bytes": 154,
+      "sources": [
+        "node_modules/zod/v4/locales/cs.js"
+      ]
+    },
+    {
       "path": "assets/sidequest-widget.html",
-      "bytes": 574963,
+      "bytes": 101844,
       "sources": [
         "public/sidequest-widget.html"
       ]
     },
     {
       "path": "assets/claude-inline-widget.html",
-      "bytes": 54564,
+      "bytes": 81669,
       "sources": [
         "plugin/skills/sidequest/assets/claude-inline-widget.html"
       ]
     },
     {
       "path": "sidequest-mcp-app.mjs",
-      "bytes": 700491,
+      "bytes": 203604,
       "sources": [
-        "node_modules/ajv/dist/compile/codegen/code.js",
-        "node_modules/ajv/dist/compile/codegen/scope.js",
-        "node_modules/ajv/dist/compile/codegen/index.js",
-        "node_modules/ajv/dist/compile/util.js",
-        "node_modules/ajv/dist/compile/names.js",
-        "node_modules/ajv/dist/compile/errors.js",
-        "node_modules/ajv/dist/compile/validate/boolSchema.js",
-        "node_modules/ajv/dist/compile/rules.js",
-        "node_modules/ajv/dist/compile/validate/applicability.js",
-        "node_modules/ajv/dist/compile/validate/dataType.js",
-        "node_modules/ajv/dist/compile/validate/defaults.js",
-        "node_modules/ajv/dist/vocabularies/code.js",
-        "node_modules/ajv/dist/compile/validate/keyword.js",
-        "node_modules/ajv/dist/compile/validate/subschema.js",
-        "node_modules/fast-deep-equal/index.js",
-        "node_modules/json-schema-traverse/index.js",
-        "node_modules/ajv/dist/compile/resolve.js",
-        "node_modules/ajv/dist/compile/validate/index.js",
-        "node_modules/ajv/dist/runtime/validation_error.js",
-        "node_modules/ajv/dist/compile/ref_error.js",
-        "node_modules/ajv/dist/compile/index.js",
-        "node_modules/ajv/dist/refs/data.json",
-        "node_modules/fast-uri/lib/utils.js",
-        "node_modules/fast-uri/lib/schemes.js",
-        "node_modules/fast-uri/index.js",
-        "node_modules/ajv/dist/runtime/uri.js",
-        "node_modules/ajv/dist/core.js",
+        "server.ts",
+        "node_modules/@modelcontextprotocol/sdk/dist/esm/server/stdio.js",
+        "node_modules/@modelcontextprotocol/sdk/dist/esm/shared/stdio.js",
+        "plugin/lib/escape-puzzles.mjs",
+        "plugin/lib/escape-hard-puzzles.mjs",
+        "plugin/lib/escape-impossible-puzzles.mjs",
+        "plugin/lib/escape-impossible-variety.mjs",
+        "plugin/lib/escape.mjs",
+        "plugin/lib/escape-score.mjs",
+        "game-tools.ts",
+        "plugin/lib/opening-controller.mjs",
+        "public/sidequest-widget.html",
+        "plugin/skills/sidequest/assets/claude-inline-widget.html",
+        "plugin/.claude-plugin/plugin.json",
+        "plugin/lib/preferences.mjs",
+        "plugin/lib/runtime-config.mjs",
+        "plugin/lib/opening-state.mjs",
+        "plugin/lib/local-preferences-server.mjs",
+        "plugin/lib/prepare-game.mjs"
+      ]
+    },
+    {
+      "path": "shared-L6PR6PF5.mjs",
+      "bytes": 43849,
+      "sources": [
+        "node_modules/@modelcontextprotocol/sdk/dist/esm/server/completable.js",
+        "node_modules/@modelcontextprotocol/sdk/dist/esm/shared/uriTemplate.js",
+        "node_modules/@modelcontextprotocol/sdk/dist/esm/shared/toolNameValidation.js",
+        "node_modules/@modelcontextprotocol/sdk/dist/esm/experimental/tasks/mcp-server.js",
+        "node_modules/zod/index.js",
+        "node_modules/@modelcontextprotocol/sdk/dist/esm/server/mcp.js"
+      ]
+    },
+    {
+      "path": "shared-SSLBBRHB.mjs",
+      "bytes": 22894,
+      "sources": [
+        "node_modules/@modelcontextprotocol/ext-apps/dist/src/server/index.js"
+      ]
+    },
+    {
+      "path": "shared-XDLDJJKT.mjs",
+      "bytes": 120165,
+      "sources": [
         "node_modules/ajv/dist/vocabularies/core/id.js",
         "node_modules/ajv/dist/vocabularies/core/ref.js",
         "node_modules/ajv/dist/vocabularies/core/index.js",
@@ -90,9 +674,17 @@
         "node_modules/ajv-formats/dist/formats.js",
         "node_modules/ajv-formats/dist/limit.js",
         "node_modules/ajv-formats/dist/index.js",
-        "server.ts",
+        "node_modules/@modelcontextprotocol/sdk/dist/esm/validation/ajv-provider.js",
+        "node_modules/@modelcontextprotocol/sdk/dist/esm/experimental/tasks/server.js",
+        "node_modules/@modelcontextprotocol/sdk/dist/esm/experimental/tasks/helpers.js",
+        "node_modules/@modelcontextprotocol/sdk/dist/esm/server/index.js"
+      ]
+    },
+    {
+      "path": "shared-3M6IWPEP.mjs",
+      "bytes": 85786,
+      "sources": [
         "node_modules/@modelcontextprotocol/sdk/dist/esm/server/zod-compat.js",
-        "node_modules/@modelcontextprotocol/sdk/dist/esm/types.js",
         "node_modules/@modelcontextprotocol/sdk/dist/esm/experimental/tasks/interfaces.js",
         "node_modules/zod-to-json-schema/dist/esm/Options.js",
         "node_modules/zod-to-json-schema/dist/esm/index.js",
@@ -133,78 +725,101 @@
         "node_modules/zod-to-json-schema/dist/esm/parseDef.js",
         "node_modules/zod-to-json-schema/dist/esm/zodToJsonSchema.js",
         "node_modules/@modelcontextprotocol/sdk/dist/esm/server/zod-json-schema-compat.js",
-        "node_modules/@modelcontextprotocol/sdk/dist/esm/shared/protocol.js",
-        "node_modules/@modelcontextprotocol/ext-apps/dist/src/server/index.js",
-        "node_modules/@modelcontextprotocol/sdk/dist/esm/validation/ajv-provider.js",
-        "node_modules/@modelcontextprotocol/sdk/dist/esm/experimental/tasks/server.js",
-        "node_modules/@modelcontextprotocol/sdk/dist/esm/experimental/tasks/helpers.js",
-        "node_modules/@modelcontextprotocol/sdk/dist/esm/server/index.js",
-        "node_modules/@modelcontextprotocol/sdk/dist/esm/server/completable.js",
-        "node_modules/@modelcontextprotocol/sdk/dist/esm/shared/toolNameValidation.js",
-        "node_modules/@modelcontextprotocol/sdk/dist/esm/experimental/tasks/mcp-server.js",
-        "node_modules/zod/index.js",
-        "node_modules/@modelcontextprotocol/sdk/dist/esm/server/mcp.js",
-        "node_modules/@modelcontextprotocol/sdk/dist/esm/server/stdio.js",
-        "node_modules/@modelcontextprotocol/sdk/dist/esm/shared/stdio.js",
-        "plugin/lib/escape-puzzles.mjs",
-        "plugin/lib/escape-hard-puzzles.mjs",
-        "plugin/lib/escape-impossible-puzzles.mjs",
-        "plugin/lib/escape-impossible-variety.mjs",
-        "plugin/lib/escape.mjs",
-        "plugin/lib/escape-score.mjs",
-        "game-tools.ts",
-        "plugin/lib/opening-controller.mjs",
-        "public/sidequest-widget.html",
-        "plugin/skills/sidequest/assets/claude-inline-widget.html",
-        "plugin/.claude-plugin/plugin.json",
-        "plugin/lib/preferences.mjs",
-        "plugin/lib/runtime-config.mjs",
-        "plugin/lib/opening-state.mjs",
-        "plugin/lib/local-preferences-server.mjs",
-        "plugin/lib/prepare-game.mjs"
+        "node_modules/@modelcontextprotocol/sdk/dist/esm/shared/protocol.js"
+      ]
+    },
+    {
+      "path": "shared-UEA5ZIDD.mjs",
+      "bytes": 35760,
+      "sources": [
+        "node_modules/ajv/dist/runtime/validation_error.js",
+        "node_modules/ajv/dist/compile/ref_error.js",
+        "node_modules/ajv/dist/compile/index.js",
+        "node_modules/ajv/dist/refs/data.json",
+        "node_modules/ajv/dist/runtime/uri.js",
+        "node_modules/ajv/dist/core.js"
+      ]
+    },
+    {
+      "path": "shared-YE5YIP4O.mjs",
+      "bytes": 74063,
+      "sources": [
+        "node_modules/ajv/dist/compile/util.js",
+        "node_modules/ajv/dist/compile/names.js",
+        "node_modules/ajv/dist/compile/errors.js",
+        "node_modules/ajv/dist/compile/validate/boolSchema.js",
+        "node_modules/ajv/dist/compile/rules.js",
+        "node_modules/ajv/dist/compile/validate/applicability.js",
+        "node_modules/ajv/dist/compile/validate/dataType.js",
+        "node_modules/ajv/dist/compile/validate/defaults.js",
+        "node_modules/ajv/dist/vocabularies/code.js",
+        "node_modules/ajv/dist/compile/validate/keyword.js",
+        "node_modules/ajv/dist/compile/validate/subschema.js",
+        "node_modules/fast-deep-equal/index.js",
+        "node_modules/json-schema-traverse/index.js",
+        "node_modules/ajv/dist/compile/resolve.js",
+        "node_modules/ajv/dist/compile/validate/index.js"
+      ]
+    },
+    {
+      "path": "shared-XNFJ53DP.mjs",
+      "bytes": 34308,
+      "sources": [
+        "node_modules/ajv/dist/compile/codegen/code.js",
+        "node_modules/ajv/dist/compile/codegen/scope.js",
+        "node_modules/ajv/dist/compile/codegen/index.js"
+      ]
+    },
+    {
+      "path": "shared-R4UIGWAJ.mjs",
+      "bytes": 24399,
+      "sources": [
+        "node_modules/fast-uri/lib/schemes.js",
+        "node_modules/fast-uri/index.js"
+      ]
+    },
+    {
+      "path": "shared-PNSUV4BT.mjs",
+      "bytes": 17866,
+      "sources": [
+        "node_modules/fast-uri/lib/utils.js"
+      ]
+    },
+    {
+      "path": "shared-M26TQMPZ.mjs",
+      "bytes": 58240,
+      "sources": [
+        "node_modules/@modelcontextprotocol/sdk/dist/esm/types.js"
       ]
     },
     {
       "path": "validation-v3.mjs",
-      "bytes": 3492,
+      "bytes": 3532,
       "sources": [
         "node_modules/zod/v3/index.js"
       ]
     },
     {
-      "path": "shared-FKZRMZ4G.mjs",
-      "bytes": 123318,
+      "path": "shared-TOSAB6AX.mjs",
+      "bytes": 4936,
       "sources": [
         "node_modules/zod/v3/external.js",
-        "node_modules/zod/v3/helpers/util.js",
-        "node_modules/zod/v3/ZodError.js",
-        "node_modules/zod/v3/locales/en.js",
-        "node_modules/zod/v3/errors.js",
-        "node_modules/zod/v3/helpers/parseUtil.js",
-        "node_modules/zod/v3/helpers/errorUtil.js",
-        "node_modules/zod/v3/types.js",
         "node_modules/zod/v3/index.js"
       ]
     },
     {
       "path": "validation-v4.mjs",
-      "bytes": 7149,
+      "bytes": 9629,
       "sources": [
         "node_modules/zod/v4/index.js"
       ]
     },
     {
-      "path": "shared-WJZXAJVT.mjs",
-      "bytes": 94930,
+      "path": "shared-GVGF5P5Z.mjs",
+      "bytes": 14392,
       "sources": [
         "node_modules/zod/v4/classic/external.js",
-        "node_modules/zod/v4/classic/schemas.js",
-        "node_modules/zod/v4/classic/checks.js",
-        "node_modules/zod/v4/classic/errors.js",
-        "node_modules/zod/v4/classic/parse.js",
         "node_modules/zod/v4/classic/compat.js",
-        "node_modules/zod/v4/classic/iso.js",
-        "node_modules/zod/v4/classic/from-json-schema.js",
         "node_modules/zod/v4/classic/deep-partial.js",
         "node_modules/zod/v4/classic/in-out.js",
         "node_modules/zod/v4/classic/coerce.js",
@@ -213,19 +828,35 @@
       ]
     },
     {
+      "path": "shared-S4TECU4A.mjs",
+      "bytes": 26442,
+      "sources": [
+        "node_modules/zod/v4/classic/iso.js",
+        "node_modules/zod/v4/classic/from-json-schema.js"
+      ]
+    },
+    {
+      "path": "shared-V7ZS5NPA.mjs",
+      "bytes": 58223,
+      "sources": [
+        "node_modules/zod/v4/classic/schemas.js",
+        "node_modules/zod/v4/classic/checks.js",
+        "node_modules/zod/v4/classic/errors.js",
+        "node_modules/zod/v4/classic/parse.js"
+      ]
+    },
+    {
       "path": "validation-mini.mjs",
-      "bytes": 7573,
+      "bytes": 10013,
       "sources": [
         "node_modules/zod/v4-mini/index.js"
       ]
     },
     {
-      "path": "shared-I4J7Z2CA.mjs",
-      "bytes": 44216,
+      "path": "shared-NKC32LOT.mjs",
+      "bytes": 15953,
       "sources": [
         "node_modules/zod/v4/mini/external.js",
-        "node_modules/zod/v4/mini/parse.js",
-        "node_modules/zod/v4/mini/schemas.js",
         "node_modules/zod/v4/mini/checks.js",
         "node_modules/zod/v4/mini/deep-partial.js",
         "node_modules/zod/v4/mini/in-out.js",
@@ -235,92 +866,579 @@
       ]
     },
     {
-      "path": "shared-XD7DXOTJ.mjs",
-      "bytes": 665727,
+      "path": "shared-MWPJ42FB.mjs",
+      "bytes": 31316,
       "sources": [
-        "node_modules/zod/v4/core/util.js",
-        "node_modules/zod/v4/core/core.js",
-        "node_modules/zod/v4/core/errors.js",
-        "node_modules/zod/v4/core/parse.js",
-        "node_modules/zod/v4/core/regexes.js",
-        "node_modules/zod/v4/core/checks.js",
-        "node_modules/zod/v4/core/doc.js",
-        "node_modules/zod/v4/core/versions.js",
-        "node_modules/zod/v4/core/schemas.js",
-        "node_modules/zod/v4/core/memoizer.js",
-        "node_modules/zod/v4/locales/index.js",
-        "node_modules/zod/v4/locales/ar.js",
-        "node_modules/zod/v4/locales/az.js",
-        "node_modules/zod/v4/locales/be.js",
-        "node_modules/zod/v4/locales/bg.js",
-        "node_modules/zod/v4/locales/bn.js",
-        "node_modules/zod/v4/locales/ca.js",
-        "node_modules/zod/v4/locales/ckb.js",
-        "node_modules/zod/v4/locales/cs.js",
-        "node_modules/zod/v4/locales/da.js",
-        "node_modules/zod/v4/locales/de.js",
-        "node_modules/zod/v4/locales/el.js",
-        "node_modules/zod/v4/locales/en.js",
-        "node_modules/zod/v4/locales/eo.js",
-        "node_modules/zod/v4/locales/es.js",
-        "node_modules/zod/v4/locales/fa.js",
-        "node_modules/zod/v4/locales/fi.js",
-        "node_modules/zod/v4/locales/fr.js",
-        "node_modules/zod/v4/locales/fr-CA.js",
-        "node_modules/zod/v4/locales/gu.js",
-        "node_modules/zod/v4/locales/he.js",
-        "node_modules/zod/v4/locales/hi.js",
-        "node_modules/zod/v4/locales/hr.js",
-        "node_modules/zod/v4/locales/hu.js",
-        "node_modules/zod/v4/locales/hy.js",
-        "node_modules/zod/v4/locales/id.js",
-        "node_modules/zod/v4/locales/is.js",
-        "node_modules/zod/v4/locales/it.js",
-        "node_modules/zod/v4/locales/ja.js",
-        "node_modules/zod/v4/locales/ka.js",
-        "node_modules/zod/v4/locales/km.js",
-        "node_modules/zod/v4/locales/kh.js",
-        "node_modules/zod/v4/locales/kn.js",
-        "node_modules/zod/v4/locales/ko.js",
-        "node_modules/zod/v4/locales/lt.js",
-        "node_modules/zod/v4/locales/mk.js",
-        "node_modules/zod/v4/locales/ms.js",
-        "node_modules/zod/v4/locales/ne.js",
-        "node_modules/zod/v4/locales/nl.js",
-        "node_modules/zod/v4/locales/nn.js",
-        "node_modules/zod/v4/locales/no.js",
-        "node_modules/zod/v4/locales/ota.js",
-        "node_modules/zod/v4/locales/ps.js",
-        "node_modules/zod/v4/locales/pl.js",
-        "node_modules/zod/v4/locales/pt.js",
-        "node_modules/zod/v4/locales/pt-BR.js",
-        "node_modules/zod/v4/locales/ro.js",
-        "node_modules/zod/v4/locales/ru.js",
-        "node_modules/zod/v4/locales/sk.js",
-        "node_modules/zod/v4/locales/sl.js",
-        "node_modules/zod/v4/locales/sv.js",
-        "node_modules/zod/v4/locales/ta.js",
-        "node_modules/zod/v4/locales/tg.js",
-        "node_modules/zod/v4/locales/th.js",
-        "node_modules/zod/v4/locales/tk.js",
-        "node_modules/zod/v4/locales/tr.js",
-        "node_modules/zod/v4/locales/uk.js",
-        "node_modules/zod/v4/locales/ua.js",
-        "node_modules/zod/v4/locales/ur.js",
-        "node_modules/zod/v4/locales/uz.js",
-        "node_modules/zod/v4/locales/vi.js",
-        "node_modules/zod/v4/locales/zh-CN.js",
-        "node_modules/zod/v4/locales/zh-TW.js",
-        "node_modules/zod/v4/locales/yo.js",
-        "node_modules/zod/v4/core/registries.js",
-        "node_modules/zod/v4/core/compile.js",
-        "node_modules/zod/v4/core/api.js",
-        "node_modules/zod/v4/core/to-json-schema.js",
-        "node_modules/zod/v4/core/json-schema-processors.js",
+        "node_modules/zod/v4/mini/parse.js",
+        "node_modules/zod/v4/mini/schemas.js"
+      ]
+    },
+    {
+      "path": "shared-T5KNVZUT.mjs",
+      "bytes": 5343,
+      "sources": [
+        "node_modules/zod/v4/core/visit.js"
+      ]
+    },
+    {
+      "path": "shared-OFYBAI5O.mjs",
+      "bytes": 17633,
+      "sources": [
         "node_modules/zod/v4/core/index.js",
         "node_modules/zod/v4/core/json-schema-generator.js",
-        "node_modules/zod/v4/core/json-schema.js",
-        "node_modules/zod/v4/core/visit.js"
+        "node_modules/zod/v4/core/json-schema.js"
+      ]
+    },
+    {
+      "path": "shared-4DIQLZ6Q.mjs",
+      "bytes": 66857,
+      "sources": [
+        "node_modules/zod/v4/core/memoizer.js",
+        "node_modules/zod/v4/core/compile.js"
+      ]
+    },
+    {
+      "path": "shared-KYYNOOZH.mjs",
+      "bytes": 25598,
+      "sources": [
+        "node_modules/zod/v4/core/api.js"
+      ]
+    },
+    {
+      "path": "shared-2LZ6CDGQ.mjs",
+      "bytes": 27670,
+      "sources": [
+        "node_modules/zod/v4/core/json-schema-processors.js"
+      ]
+    },
+    {
+      "path": "shared-7DXKX2WA.mjs",
+      "bytes": 17679,
+      "sources": [
+        "node_modules/zod/v4/core/to-json-schema.js"
+      ]
+    },
+    {
+      "path": "shared-NNGEPZCW.mjs",
+      "bytes": 1437,
+      "sources": [
+        "node_modules/zod/v4/core/registries.js"
+      ]
+    },
+    {
+      "path": "shared-T72V6KN6.mjs",
+      "bytes": 5133,
+      "sources": [
+        "node_modules/zod/v4/locales/index.js"
+      ]
+    },
+    {
+      "path": "shared-4VMDAMQB.mjs",
+      "bytes": 167,
+      "sources": [
+        "node_modules/zod/v4/locales/ua.js"
+      ]
+    },
+    {
+      "path": "shared-HOVE3QLY.mjs",
+      "bytes": 7815,
+      "sources": [
+        "node_modules/zod/v4/locales/ur.js"
+      ]
+    },
+    {
+      "path": "shared-FXW4N35E.mjs",
+      "bytes": 4397,
+      "sources": [
+        "node_modules/zod/v4/locales/uz.js"
+      ]
+    },
+    {
+      "path": "shared-5NVWWQ57.mjs",
+      "bytes": 4953,
+      "sources": [
+        "node_modules/zod/v4/locales/vi.js"
+      ]
+    },
+    {
+      "path": "shared-NOQRJKZM.mjs",
+      "bytes": 4774,
+      "sources": [
+        "node_modules/zod/v4/locales/zh-CN.js"
+      ]
+    },
+    {
+      "path": "shared-T4HZTVCT.mjs",
+      "bytes": 4885,
+      "sources": [
+        "node_modules/zod/v4/locales/zh-TW.js"
+      ]
+    },
+    {
+      "path": "shared-URRWNDR7.mjs",
+      "bytes": 5055,
+      "sources": [
+        "node_modules/zod/v4/locales/yo.js"
+      ]
+    },
+    {
+      "path": "shared-3DHXB55E.mjs",
+      "bytes": 4282,
+      "sources": [
+        "node_modules/zod/v4/locales/sl.js"
+      ]
+    },
+    {
+      "path": "shared-R4KUH2RM.mjs",
+      "bytes": 4369,
+      "sources": [
+        "node_modules/zod/v4/locales/sv.js"
+      ]
+    },
+    {
+      "path": "shared-BOZJO3PI.mjs",
+      "bytes": 8667,
+      "sources": [
+        "node_modules/zod/v4/locales/ta.js"
+      ]
+    },
+    {
+      "path": "shared-QXQ6KQOI.mjs",
+      "bytes": 7859,
+      "sources": [
+        "node_modules/zod/v4/locales/tg.js"
+      ]
+    },
+    {
+      "path": "shared-ZUASGEDZ.mjs",
+      "bytes": 8528,
+      "sources": [
+        "node_modules/zod/v4/locales/th.js"
+      ]
+    },
+    {
+      "path": "shared-XFGEIDGH.mjs",
+      "bytes": 4054,
+      "sources": [
+        "node_modules/zod/v4/locales/tk.js"
+      ]
+    },
+    {
+      "path": "shared-E3SXAYKO.mjs",
+      "bytes": 4349,
+      "sources": [
+        "node_modules/zod/v4/locales/tr.js"
+      ]
+    },
+    {
+      "path": "shared-6IGJ233H.mjs",
+      "bytes": 8335,
+      "sources": [
+        "node_modules/zod/v4/locales/uk.js"
+      ]
+    },
+    {
+      "path": "shared-CX6BCTOY.mjs",
+      "bytes": 4433,
+      "sources": [
+        "node_modules/zod/v4/locales/ota.js"
+      ]
+    },
+    {
+      "path": "shared-CID7PNPN.mjs",
+      "bytes": 6458,
+      "sources": [
+        "node_modules/zod/v4/locales/ps.js"
+      ]
+    },
+    {
+      "path": "shared-VSSU6IKM.mjs",
+      "bytes": 4913,
+      "sources": [
+        "node_modules/zod/v4/locales/pl.js"
+      ]
+    },
+    {
+      "path": "shared-J62GFSDM.mjs",
+      "bytes": 6434,
+      "sources": [
+        "node_modules/zod/v4/locales/pt.js"
+      ]
+    },
+    {
+      "path": "shared-CEPLR566.mjs",
+      "bytes": 6435,
+      "sources": [
+        "node_modules/zod/v4/locales/pt-BR.js"
+      ]
+    },
+    {
+      "path": "shared-3G3WU7BH.mjs",
+      "bytes": 4557,
+      "sources": [
+        "node_modules/zod/v4/locales/ro.js"
+      ]
+    },
+    {
+      "path": "shared-Q3XDGXRI.mjs",
+      "bytes": 9589,
+      "sources": [
+        "node_modules/zod/v4/locales/ru.js"
+      ]
+    },
+    {
+      "path": "shared-PSVM2W4B.mjs",
+      "bytes": 4695,
+      "sources": [
+        "node_modules/zod/v4/locales/sk.js"
+      ]
+    },
+    {
+      "path": "shared-LZ43MEEP.mjs",
+      "bytes": 5418,
+      "sources": [
+        "node_modules/zod/v4/locales/ko.js"
+      ]
+    },
+    {
+      "path": "shared-64HPXNQ4.mjs",
+      "bytes": 7399,
+      "sources": [
+        "node_modules/zod/v4/locales/lt.js"
+      ]
+    },
+    {
+      "path": "shared-I7QZLQQO.mjs",
+      "bytes": 7460,
+      "sources": [
+        "node_modules/zod/v4/locales/mk.js"
+      ]
+    },
+    {
+      "path": "shared-WOIX5M6R.mjs",
+      "bytes": 4122,
+      "sources": [
+        "node_modules/zod/v4/locales/ms.js"
+      ]
+    },
+    {
+      "path": "shared-4Y2TFMUK.mjs",
+      "bytes": 7003,
+      "sources": [
+        "node_modules/zod/v4/locales/ne.js"
+      ]
+    },
+    {
+      "path": "shared-PEN2ICYL.mjs",
+      "bytes": 4370,
+      "sources": [
+        "node_modules/zod/v4/locales/nl.js"
+      ]
+    },
+    {
+      "path": "shared-VVN2FUXE.mjs",
+      "bytes": 4161,
+      "sources": [
+        "node_modules/zod/v4/locales/nn.js"
+      ]
+    },
+    {
+      "path": "shared-73IMHMDF.mjs",
+      "bytes": 4178,
+      "sources": [
+        "node_modules/zod/v4/locales/no.js"
+      ]
+    },
+    {
+      "path": "shared-SZRARV4N.mjs",
+      "bytes": 4210,
+      "sources": [
+        "node_modules/zod/v4/locales/id.js"
+      ]
+    },
+    {
+      "path": "shared-GM6RVIPN.mjs",
+      "bytes": 4395,
+      "sources": [
+        "node_modules/zod/v4/locales/is.js"
+      ]
+    },
+    {
+      "path": "shared-AD2BSCS5.mjs",
+      "bytes": 4219,
+      "sources": [
+        "node_modules/zod/v4/locales/it.js"
+      ]
+    },
+    {
+      "path": "shared-LYHHZETZ.mjs",
+      "bytes": 5671,
+      "sources": [
+        "node_modules/zod/v4/locales/ja.js"
+      ]
+    },
+    {
+      "path": "shared-NDE6N3ZS.mjs",
+      "bytes": 8342,
+      "sources": [
+        "node_modules/zod/v4/locales/ka.js"
+      ]
+    },
+    {
+      "path": "shared-STQINMLD.mjs",
+      "bytes": 167,
+      "sources": [
+        "node_modules/zod/v4/locales/kh.js"
+      ]
+    },
+    {
+      "path": "shared-QYGMAFOL.mjs",
+      "bytes": 8435,
+      "sources": [
+        "node_modules/zod/v4/locales/km.js"
+      ]
+    },
+    {
+      "path": "shared-AMYKOZD6.mjs",
+      "bytes": 8000,
+      "sources": [
+        "node_modules/zod/v4/locales/kn.js"
+      ]
+    },
+    {
+      "path": "shared-NC53GAZC.mjs",
+      "bytes": 4889,
+      "sources": [
+        "node_modules/zod/v4/locales/fr.js"
+      ]
+    },
+    {
+      "path": "shared-RP7QHV4Z.mjs",
+      "bytes": 4271,
+      "sources": [
+        "node_modules/zod/v4/locales/fr-CA.js"
+      ]
+    },
+    {
+      "path": "shared-4CJAJZNE.mjs",
+      "bytes": 7197,
+      "sources": [
+        "node_modules/zod/v4/locales/gu.js"
+      ]
+    },
+    {
+      "path": "shared-TSWAQCBX.mjs",
+      "bytes": 13529,
+      "sources": [
+        "node_modules/zod/v4/locales/he.js"
+      ]
+    },
+    {
+      "path": "shared-W6YIRREF.mjs",
+      "bytes": 7289,
+      "sources": [
+        "node_modules/zod/v4/locales/hi.js"
+      ]
+    },
+    {
+      "path": "shared-RLKSVPH3.mjs",
+      "bytes": 4631,
+      "sources": [
+        "node_modules/zod/v4/locales/hr.js"
+      ]
+    },
+    {
+      "path": "shared-YE2CHGB6.mjs",
+      "bytes": 4526,
+      "sources": [
+        "node_modules/zod/v4/locales/hu.js"
+      ]
+    },
+    {
+      "path": "shared-37VTOWNC.mjs",
+      "bytes": 8759,
+      "sources": [
+        "node_modules/zod/v4/locales/hy.js"
+      ]
+    },
+    {
+      "path": "shared-ER5YYUVF.mjs",
+      "bytes": 4420,
+      "sources": [
+        "node_modules/zod/v4/locales/da.js"
+      ]
+    },
+    {
+      "path": "shared-7WOQ6SQ6.mjs",
+      "bytes": 4256,
+      "sources": [
+        "node_modules/zod/v4/locales/de.js"
+      ]
+    },
+    {
+      "path": "shared-P6TDY3ED.mjs",
+      "bytes": 8283,
+      "sources": [
+        "node_modules/zod/v4/locales/el.js"
+      ]
+    },
+    {
+      "path": "shared-JQPL2HVE.mjs",
+      "bytes": 4597,
+      "sources": [
+        "node_modules/zod/v4/locales/en.js"
+      ]
+    },
+    {
+      "path": "shared-M42P2DOX.mjs",
+      "bytes": 4290,
+      "sources": [
+        "node_modules/zod/v4/locales/eo.js"
+      ]
+    },
+    {
+      "path": "shared-44MP7YAL.mjs",
+      "bytes": 5003,
+      "sources": [
+        "node_modules/zod/v4/locales/es.js"
+      ]
+    },
+    {
+      "path": "shared-2RV4PUIP.mjs",
+      "bytes": 7137,
+      "sources": [
+        "node_modules/zod/v4/locales/fa.js"
+      ]
+    },
+    {
+      "path": "shared-4JZRW6AL.mjs",
+      "bytes": 4507,
+      "sources": [
+        "node_modules/zod/v4/locales/fi.js"
+      ]
+    },
+    {
+      "path": "shared-K53LXUJ6.mjs",
+      "bytes": 7522,
+      "sources": [
+        "node_modules/zod/v4/locales/ar.js"
+      ]
+    },
+    {
+      "path": "shared-AHF2GJIZ.mjs",
+      "bytes": 4618,
+      "sources": [
+        "node_modules/zod/v4/locales/az.js"
+      ]
+    },
+    {
+      "path": "shared-D6QJIYCZ.mjs",
+      "bytes": 9300,
+      "sources": [
+        "node_modules/zod/v4/locales/be.js"
+      ]
+    },
+    {
+      "path": "shared-UMBPWFKX.mjs",
+      "bytes": 8292,
+      "sources": [
+        "node_modules/zod/v4/locales/bg.js"
+      ]
+    },
+    {
+      "path": "shared-DJPK7O4M.mjs",
+      "bytes": 6838,
+      "sources": [
+        "node_modules/zod/v4/locales/bn.js"
+      ]
+    },
+    {
+      "path": "shared-3OCKJH4I.mjs",
+      "bytes": 4423,
+      "sources": [
+        "node_modules/zod/v4/locales/ca.js"
+      ]
+    },
+    {
+      "path": "shared-X7DINFZC.mjs",
+      "bytes": 7844,
+      "sources": [
+        "node_modules/zod/v4/locales/ckb.js"
+      ]
+    },
+    {
+      "path": "shared-3T5DY5FQ.mjs",
+      "bytes": 4732,
+      "sources": [
+        "node_modules/zod/v4/locales/cs.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v3-types-js.mjs",
+      "bytes": 2829,
+      "sources": [
+        "node_modules/zod/v3/types.js"
+      ]
+    },
+    {
+      "path": "shared-DVBXTLPB.mjs",
+      "bytes": 119845,
+      "sources": [
+        "node_modules/zod/v3/helpers/util.js",
+        "node_modules/zod/v3/ZodError.js",
+        "node_modules/zod/v3/locales/en.js",
+        "node_modules/zod/v3/errors.js",
+        "node_modules/zod/v3/helpers/errorUtil.js",
+        "node_modules/zod/v3/helpers/parseUtil.js",
+        "node_modules/zod/v3/types.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-core-util-js.mjs",
+      "bytes": 2421,
+      "sources": [
+        "node_modules/zod/v4/core/util.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-core-checks-js.mjs",
+      "bytes": 1073,
+      "sources": [
+        "node_modules/zod/v4/core/checks.js"
+      ]
+    },
+    {
+      "path": "dependency-zod-v4-core-schemas-js.mjs",
+      "bytes": 3083,
+      "sources": [
+        "node_modules/zod/v4/core/schemas.js"
+      ]
+    },
+    {
+      "path": "shared-U5YE7T4S.mjs",
+      "bytes": 95675,
+      "sources": [
+        "node_modules/zod/v4/core/doc.js",
+        "node_modules/zod/v4/core/errors.js",
+        "node_modules/zod/v4/core/parse.js",
+        "node_modules/zod/v4/core/versions.js",
+        "node_modules/zod/v4/core/schemas.js"
+      ]
+    },
+    {
+      "path": "shared-IV6GNAZF.mjs",
+      "bytes": 23221,
+      "sources": [
+        "node_modules/zod/v4/core/regexes.js",
+        "node_modules/zod/v4/core/checks.js"
+      ]
+    },
+    {
+      "path": "shared-QMBASAPX.mjs",
+      "bytes": 29674,
+      "sources": [
+        "node_modules/zod/v4/core/util.js",
+        "node_modules/zod/v4/core/core.js"
       ]
     },
     {

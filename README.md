@@ -18,12 +18,11 @@ included. There is no time limit and no Sidequest account or API key.
 | Claude Chat | Ask “Open Sidequest” | Not supported; open on request |
 | Cowork | Ask “Open Sidequest” | With the full plugin and approved hooks |
 | Claude Code desktop | Send `/sidequest:sidequest` | With approved hooks; opens in the Files pane |
-| Claude Code terminal | Enter `/sidequest-terminal` | Turn on in the game's Settings |
+| Claude Code terminal | Run the standalone terminal game in a separate terminal | Not supported in the terminal game |
 
 Code/Cowork local tools require [Node.js 22.13+](https://nodejs.org/).
-The terminal pane requires **Claude Code 2.1.287+**, enabled native mods, and a
-trusted workspace. Allow at least 41 columns and 30 rows; a narrow pane may
-need more height. Host or organization restrictions still apply.
+The directory package does not include native mods. For terminal play, run
+`node "<plugin-root>/scripts/play-terminal.mjs"` in a separate terminal.
 
 **Installing from GitHub instead?** In Claude Code, run these commands, then
 restart Claude. Skip this if you installed through its plugin manager:
@@ -39,8 +38,7 @@ restart Claude. Skip this if you installed through its plugin manager:
   **Terminal:** click a block's label, then a direction. Keyboard help is built in.
 - Click **Hint** if stuck. Solve a regular round to unlock the next. Impossible
   changes at midnight New York time; curated puzzle catalogs eventually repeat.
-- **Minimize** keeps the game compact. In the terminal, Minimize or focused
-  **Esc** hides it until you choose Play again. **Pause** suspends automatic
+- **Minimize** keeps the game compact. **Pause** suspends automatic
   openings; **Off** disables them.
 
 ## Automatic breaks
@@ -49,14 +47,10 @@ Code desktop and Cowork hooks default to **15 seconds**, requesting a puzzle
 at the next completed tool step. **Play now does not change** that preference.
 Ask Claude to check setup or change the delay, and confirm that a puzzle appears.
 
-Terminal breaks start **Off**. Choose **Settings → After 15s, 30s or 60s** to
-open during a longer task without taking keyboard focus. Terminal settings are
-separate, and terminal puzzle progress lasts for the current session.
-
 Chat has no automatic timer. The remote game cannot change local hook settings;
 in Cowork, ask the full plugin to pause or change its breaks. There is no promised
-cross-device sync. Desktop/Cowork/terminal have been playtested on Mac. Earlier
-desktop builds worked for a Windows tester; the new terminal pane on Windows,
+cross-device sync. Desktop/Cowork have been playtested on Mac. Earlier
+desktop builds worked for a Windows tester; the standalone terminal game on Windows,
 Linux, and mobile play are not yet verified.
 
 ## Privacy and help
@@ -73,3 +67,12 @@ Need help? Read [Support](SUPPORT.md) or email
 [Dav.lederer@gmail.com](mailto:Dav.lederer@gmail.com).
 Sidequest is proprietary and governed by its [license](LICENSE).
 [Third-party licenses](THIRD-PARTY-NOTICES.md) remain unchanged.
+
+## Local hooks and state
+
+The UserPromptSubmit, PostToolUse, Stop and SessionEnd command hooks run
+`scripts/wait-detector.mjs` to track elapsed time and offer or cancel breaks.
+They do not install a native mod or set host environment variables. Local state
+uses a SHA-256 digest of the host-provided session ID as a filename, plus a random
+opening ticket. These are not API keys or authentication credentials. The state
+module reads only Sidequest state files; it has no network calls.
