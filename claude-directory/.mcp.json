@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sidequest-chat": {
+      "type": "http",
+      "url": "https://sidequest-claude-mcp.davidlederer7.workers.dev/mcp"
+    }
+  }
+}
