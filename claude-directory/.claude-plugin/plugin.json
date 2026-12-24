@@ -1,0 +1,17 @@
+{
+  "name": "sidequest-puzzle-breaks",
+  "displayName": "Sidequest Puzzle Breaks",
+  "version": "0.5.27",
+  "description": "Sliding-block puzzle breaks to keep your mind sharp while AI works.",
+  "author": {
+    "name": "David Lederer",
+    "email": "Dav.lederer@gmail.com"
+  },
+  "homepage": "https://sidequest.davidlederer7.chatgpt.site",
+  "repository": "https://github.com/DavidLederer7/sidequest-claude",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://sidequest.davidlederer7.chatgpt.site/help",
+  "supportUrl": "https://sidequest.davidlederer7.chatgpt.site/help",
+  "privacyPolicyUrl": "https://sidequest.davidlederer7.chatgpt.site/privacy.html",
+  "keywords": ["puzzles", "games", "breaks"]
+}
