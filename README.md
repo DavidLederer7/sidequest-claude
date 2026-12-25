@@ -1,78 +1,16 @@
 # Sidequest
 
-**Your agent works. You stay sharp.** Take a puzzle break without leaving Claude.
-Slide the blocks to clear a path to the exit. Play Easy, Medium or Hard rounds,
-or try the daily Impossible challenge. Hints, undo and shareable challenges are
-included. There is no time limit and no Sidequest account or API key.
+**Your agent works. You stay sharp.** Play a sliding-block puzzle in Claude while AI works on a longer task. Move the blocks to guide the blue block to the exit. Choose Easy, Medium, Hard, or the daily Impossible puzzle. Hints, undo, and shareable challenges are available.
 
-## Install and play
+## Open the game
 
-1. Add **Sidequest** through Claude's plugin manager and review its permissions.
-   If already installed, update that copy rather than installing another.
-2. In the plugin's **Connectors** tab, connect **sidequest-chat** for inline
-   play in Chat and Cowork. No Sidequest login is needed.
-3. Start a new conversation and follow the instruction for your app below.
+1. Add Sidequest from Claude's plugin directory and connect its **sidequest-chat** connector when prompted. It needs no Sidequest account or API key.
+2. Ask Claude, “Open Sidequest.” The remote connector provides the interactive puzzle in supported Chat and Cowork views. In Claude Code, rendering depends on the client; if the game does not appear, use the [public game](https://sidequest.davidlederer7.chatgpt.site).
 
-| Where you play | How to open | Automatic breaks |
-| --- | --- | --- |
-| Claude Chat | Ask “Open Sidequest” | Not supported; open on request |
-| Cowork | Ask “Open Sidequest” | With the full plugin and approved hooks |
-| Claude Code desktop | Send `/sidequest:sidequest` | With approved hooks; opens in the Files pane |
-| Claude Code terminal | Run the standalone terminal game in a separate terminal | Not supported in the terminal game |
+During a clearly long writing, research, or coding task, Claude may open one puzzle near the start while continuing the work. Ask Claude not to open Sidequest whenever you prefer to skip it. This directory edition does not include local command hooks, a local MCP server, or a terminal game, so it has no timed break trigger.
 
-Code/Cowork local tools require [Node.js 22.13+](https://nodejs.org/).
-The directory package does not include native mods. For terminal play, run
-`node "<plugin-root>/scripts/play-terminal.mjs"` in a separate terminal.
+## Privacy and support
 
-**Installing from GitHub instead?** In Claude Code, run these commands, then
-restart Claude. Skip this if you installed through its plugin manager:
+The hosted connector receives puzzle requests and move histories to render puzzles and validate solves. It does not request conversation text, source code, or local files. A shared challenge opens the public game website. See the [privacy policy](https://sidequest.davidlederer7.chatgpt.site/privacy.html) and [support page](https://sidequest.davidlederer7.chatgpt.site/help.html), or email [Dav.lederer@gmail.com](mailto:Dav.lederer@gmail.com).
 
-```text
-/plugin marketplace add DavidLederer7/sidequest-claude
-/plugin install sidequest@sidequest
-```
-
-## Play your way
-
-- **Graphical game:** drag a block, or select it and click its destination.
-  **Terminal:** click a block's label, then a direction. Keyboard help is built in.
-- Click **Hint** if stuck. Solve a regular round to unlock the next. Impossible
-  changes at midnight New York time; curated puzzle catalogs eventually repeat.
-- **Minimize** keeps the game compact. **Pause** suspends automatic
-  openings; **Off** disables them.
-
-## Automatic breaks
-
-Code desktop and Cowork hooks default to **15 seconds**, requesting a puzzle
-at the next completed tool step. **Play now does not change** that preference.
-Ask Claude to check setup or change the delay, and confirm that a puzzle appears.
-
-Chat has no automatic timer. The remote game cannot change local hook settings;
-in Cowork, ask the full plugin to pause or change its breaks. There is no promised
-cross-device sync. Desktop/Cowork have been playtested on Mac. Earlier
-desktop builds worked for a Windows tester; the standalone terminal game on Windows,
-Linux, and mobile play are not yet verified.
-
-## Privacy and help
-
-Local play does not upload scores, prompts or source code. The hosted connector
-receives puzzle requests and move histories for validation, not conversation
-text. Shared links open the [public game](https://sidequest.davidlederer7.chatgpt.site),
-where completed scores are submitted to a leaderboard under a guest name.
-See the [privacy notice](PRIVACY.md) and
-[public privacy notice](https://sidequest.davidlederer7.chatgpt.site/privacy.html)
-for storage and hosting details.
-
-Need help? Read [Support](SUPPORT.md) or email
-[Dav.lederer@gmail.com](mailto:Dav.lederer@gmail.com).
-Sidequest is proprietary and governed by its [license](LICENSE).
-[Third-party licenses](THIRD-PARTY-NOTICES.md) remain unchanged.
-
-## Local hooks and state
-
-The UserPromptSubmit, PostToolUse, Stop and SessionEnd command hooks run
-`scripts/wait-detector.mjs` to track elapsed time and offer or cancel breaks.
-They do not install a native mod or set host environment variables. Local state
-uses a SHA-256 digest of the host-provided session ID as a filename, plus a random
-opening ticket. These are not API keys or authentication credentials. The state
-module reads only Sidequest state files; it has no network calls.
+Sidequest is governed by the included [license](LICENSE).
