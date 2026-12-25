@@ -1,16 +1,19 @@
-# Sidequest
+# Sidequest Puzzles
 
-**Your agent works. You stay sharp.** Play a sliding-block puzzle in Claude while AI works on a longer task. Move the blocks to guide the blue block to the exit. Choose Easy, Medium, Hard, or the daily Impossible puzzle. Hints, undo, and shareable challenges are available.
+**Stay sharp while AI works.** Slide the gray blocks out of the way and guide the blue block to the exit. Choose Easy, Medium, Hard, or the daily Impossible puzzle. Use hints, undo a move, or share a challenge with a friend.
 
-## Open the game
+## Play in Claude
 
-1. Add Sidequest from Claude's plugin directory and connect its **sidequest-chat** connector when prompted. It needs no Sidequest account or API key.
-2. Ask Claude, “Open Sidequest.” The remote connector provides the interactive puzzle in supported Chat and Cowork views. In Claude Code, rendering depends on the client; if the game does not appear, use the [public game](https://sidequest.davidlederer7.chatgpt.site).
+1. Install **Sidequest Puzzles** from Claude's plugin directory and connect **sidequest-chat** when prompted. No Sidequest account or API key is needed.
+2. Ask Claude to “Open Sidequest Puzzles” or “Open Sidequest.” The puzzle opens inside supported Chat and Cowork views. You can minimize it at any time.
+3. Drag a block along its row or column. Select **Hint** to see a suggested move or **Share** to copy a challenge link.
 
-During a clearly long writing, research, or coding task, Claude may open one puzzle near the start while continuing the work. Ask Claude not to open Sidequest whenever you prefer to skip it. This directory edition does not include local command hooks, a local MCP server, or a terminal game, so it has no timed break trigger.
+During a long writing, research, or coding task, Claude may open a puzzle once near the start and continue working. To skip it, say “Keep Sidequest closed.”
+
+In Claude Code, display support varies by client. For terminal sessions, use the [public game](https://sidequest.davidlederer7.chatgpt.site). This edition uses the hosted connector and includes no local server, terminal game, or timed breaks.
 
 ## Privacy and support
 
-The hosted connector receives puzzle requests and move histories to render puzzles and validate solves. It does not request conversation text, source code, or local files. A shared challenge opens the public game website. See the [privacy policy](https://sidequest.davidlederer7.chatgpt.site/privacy.html) and [support page](https://sidequest.davidlederer7.chatgpt.site/help.html), or email [Dav.lederer@gmail.com](mailto:Dav.lederer@gmail.com).
+The connector receives puzzle requests, puzzle IDs, and move histories to display puzzles and validate solves. It does not request conversation text, source code, or local files. Shared challenges open the public game website.
 
-Sidequest is governed by the included [license](LICENSE).
+[Privacy policy](https://sidequest.davidlederer7.chatgpt.site/privacy.html) · [Help](https://sidequest.davidlederer7.chatgpt.site/help) · [Email support](mailto:Dav.lederer@gmail.com) · [License](LICENSE)

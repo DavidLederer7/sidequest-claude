@@ -1,8 +1,11 @@
 {
-  "name": "sidequest",
-  "version": "0.5.27",
-  "description": "Sliding-block puzzles to keep your mind sharp while AI works.",
+  "name": "sidequest-puzzles",
+  "displayName": "Sidequest Puzzles",
+  "version": "0.5.28",
+  "description": "Stay sharp while AI works. Slide the blue block to the exit, ask for a hint, or share a puzzle with a friend.",
   "author": {
     "name": "David Lederer"
-  }
+  },
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://sidequest.davidlederer7.chatgpt.site/privacy.html"
 }
